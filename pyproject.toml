@@ -1,0 +1,9 @@
+[project]
+name = "har-assignment-04-scaffold"
+version = "0.1.0"
+description = "Learning scaffold for custom recurrent human activity recognition"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

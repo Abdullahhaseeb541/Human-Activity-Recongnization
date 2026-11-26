@@ -1,0 +1,21 @@
+# Dataset archives are not committed.
+data/
+UCI HAR Dataset/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local experiment files
+*.log
